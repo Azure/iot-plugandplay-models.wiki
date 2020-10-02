@@ -16,3 +16,8 @@
 
 ## Is there any Roadmap available?
 
+## I started the certification process for IoT Plug and Play. What should I do?
+
+## I completed the certification process for IoT Plug and Play already. What should I do?
+
+## Must I use the new Device Model Repo to share the device model with solution builders?
