@@ -10,6 +10,10 @@ These two requirements added friction to users who wanted to publish their model
 
 The new design will enable the creation of custom repositories, independent of the transport protocol, that can be shared without the need to publish to the Public Model Repo.
 
+## What happens with my Company Repositories from the previous version?
+
+The previous model repo will be in ReadOnly mode once we transition all the systems to the new Device Model Repo. The data will be available until end of the year to allow users to download the models if they need to.
+
 ## How can I migrate my models from the previous version?
 
 You can download the models from your company repository using the [Azure CLI](https://docs.microsoft.com/cli/azure/) and the [azure-iot-cli-extension](https://github.com/Azure/azure-iot-cli-extension) to download the interfaces to a local file.
@@ -21,22 +25,42 @@ az iot pnp model list --query "[?modelState=='Created'].modelId"
 az iot pnp model show --model-id <model id>
 ```
 
-The new Device Model Repo includes [instructions]() and utilities to add these files to the new folder structure described in the [Resolution Convention Spec](https://github.com/Azure/device-models-tools/wiki/Resolution-Convention)
-
-## What happens with my Company Repositories from the previous version?
+The new Device Model Repo includes [instructions](https://github.com/Azure/device-models/blob/main/CONTRIBUTING.md) and utilities to add these files to the new folder structure described in the [Resolution Convention Spec](https://github.com/Azure/device-models-tools/wiki/Resolution-Convention)
 
 ## How the migration will impact model-consumers?
 
+IoT Solutions using the Model Repository MUST migrate to the new endpoint before end of the year. 
+
 ## How the migration will impact model-publishers?
+
+Model publishers must adopt the new GitHub submission workflow using Pull Requests as defined in the [Contribution guidelines](https://github.com/Azure/device-models/blob/main/CONTRIBUTING.md)
 
 ## When can I use this repo to complete the Device Certification process?
 
+Starting on October 14th, the certification portal will use the new Device Model Repo. There are no changes in the certification workflow
+
 ## Which tools are available to interact with the new DMR?
+
+You can IoT Explorer 0.13.X and up to connect to the Public Model Repo or any other repo that follows the same convention.
 
 ## Is there any Roadmap available?
 
+We are working on client libraries that will make easier to use the Device Model Repo in custom IoT solutions. We are starting with .NET and Node, and will provide clients for Python and Java. The client libraries will include support for:
+
+- Default resolution using the Public DMR
+- Resolution with custom DMR
+- Support to manage interface dependencies
+- Federation across multiple repos
+- Local Cache
+
 ## I started the certification process for IoT Plug and Play. What should I do?
+
+If your models are already published in the public repo, we will migrate those before switching to the new one. If you need to submit a new model after October 14th you will need to use the new submission flow.
 
 ## I completed the certification process for IoT Plug and Play already. What should I do?
 
-## Must I use the new Device Model Repo to share the device model with solution builders?
+If the certification is complete you dont need to do anything.
+
+## Must I use the Public Device Model Repo to share the device model with solution builders?
+
+You can submit your device model to the Public repo, but you can also host your own repo -with your own publishing policies- and share that custom repo with your partners.
