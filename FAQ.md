@@ -39,19 +39,11 @@ Model publishers must adopt the new GitHub submission workflow using Pull Reques
 
 Starting on October 14th, the certification portal will use the new Device Model Repo. There are no changes in the certification workflow
 
-## Which tools are available to interact with the new DMR?
+## Which tools and libraries are available to interact with the new DMR?
 
 You can IoT Explorer 0.13.X and up to connect to the Public Model Repo or any other repo that follows the same convention.
 
-## Is there any Roadmap available?
-
-We are working on client libraries that will make easier to use the Device Model Repo in custom IoT solutions. We are starting with .NET and Node, and will provide clients for Python and Java. The client libraries will include support for:
-
-- Default resolution using the Public DMR
-- Resolution with custom DMR
-- Support to manage interface dependencies
-- Federation across multiple repos
-- Local Cache
+We are working on client libraries for .NET, Node, Python and Java, and will be available in [https://github.com/Azure/device-models-tools/tree/dev/resolvers](https://github.com/Azure/device-models-tools/tree/dev/resolvers). In the meantime you can refer to our [samples](https://github.com/Azure/device-models-tools/tree/dev/samples) to learn how to consume models from this repo.
 
 ## I started the certification process for IoT Plug and Play. What should I do?
 
