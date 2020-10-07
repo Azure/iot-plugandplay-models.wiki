@@ -18,6 +18,8 @@ The previous model repo will be in ReadOnly mode once we transition all the syst
 
 You can download the models from your company repository using the [Azure CLI](https://docs.microsoft.com/cli/azure/) and the [azure-iot-cli-extension](https://github.com/Azure/azure-iot-cli-extension) to download the interfaces to a local file.
 
+> Note you must manually install version [0.10.2](https://github.com/Azure/azure-iot-cli-extension/releases/tag/v0.10.2) using the [alternate installation](https://github.com/Azure/azure-iot-cli-extension/blob/dev/docs/alt-install-methods.md#from-whl-package-remote-or-local-method) methods.
+
 To list all the unpublished models in your repo
 
 ```bash
