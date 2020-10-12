@@ -1,6 +1,6 @@
 # Migrating to the Device Model Repo (DMR). Frequently Asked Questions
 
-The Device Model Repository enable device and solution builders to share device models. This document highlights the most common questions when migrating to the new Model Repository based on GitHub, available in [https://github.com/Azure/device-models](https://github.com/Azure/device-models)
+The Device Model Repository enables device and solution builders to share device models. This document highlights the most common questions when migrating to the new Model Repository based on GitHub, available in [https://github.com/Azure/iot-plugandplay-models](https://github.com/Azure/iot-plugandplay-models)
 
 ## Why a new Device Model Repo (DMR)?
 
@@ -27,7 +27,7 @@ az iot pnp model list --query "[?modelState=='Created'].modelId"
 az iot pnp model show --model-id <model id>
 ```
 
-The new Device Model Repo includes [instructions](https://github.com/Azure/device-models/blob/main/CONTRIBUTING.md) and utilities to add these files to the new folder structure described in the [Resolution Convention Spec](https://github.com/Azure/device-models-tools/wiki/Resolution-Convention)
+The new Device Model Repo includes [instructions](https://github.com/Azure/iot-plugandplay-models/blob/main/CONTRIBUTING.md) and utilities to add these files to the new folder structure described in the [Resolution Convention Spec](https://github.com/Azure/device-models-tools/wiki/Resolution-Convention)
 
 ## How the migration will impact model-consumers?
 
@@ -35,7 +35,7 @@ IoT Solutions using the Model Repository MUST migrate to the new endpoint before
 
 ## How the migration will impact model-publishers?
 
-Model publishers must adopt the new GitHub submission workflow using Pull Requests as defined in the [Contribution guidelines](https://github.com/Azure/device-models/blob/main/CONTRIBUTING.md)
+Model publishers must adopt the new GitHub submission workflow using Pull Requests as defined in the [Contribution guidelines](https://github.com/Azure/iot-plugandplay-models/blob/main/pr-reqs.md)
 
 ## When can I use this repo to complete the Device Certification process?
 
@@ -45,7 +45,7 @@ Starting on October 14th, the certification portal will use the new Device Model
 
 You can IoT Explorer 0.13.X and up to connect to the Public Model Repo or any other repo that follows the same convention.
 
-We are working on client libraries for .NET, Node, Python and Java, and will be available in [https://github.com/Azure/device-models-tools/tree/dev/resolvers](https://github.com/Azure/device-models-tools/tree/dev/resolvers). In the meantime you can refer to our [samples](https://github.com/Azure/device-models-tools/tree/dev/samples) to learn how to consume models from this repo.
+We are working on client libraries for .NET, Node, Python and Java, and will be available in [https://github.com/Azure/iot-plugandplay-models-tools/tree/dev/resolvers](https://github.com/Azure/iot-plugandplay-models-tools/tree/dev/resolvers). In the meantime you can refer to our [samples](https://github.com/Azure/iot-plugandplay-models-tools/tree/dev/samples) to learn how to consume models from this repo.
 
 ## I started the certification process for IoT Plug and Play. What should I do?
 
